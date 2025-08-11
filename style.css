@@ -1,0 +1,16 @@
+h1 {
+    color:red(128,0,0);
+    background-color:rgb(191, 230, 173);
+    text-align:center;
+    text-decoration: rgb(255, 60, 0) underline;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    text-shadow: rgb(219, 204, 70) 2px 2px 5px;
+    font-style: italic;
+    font-size: 30px;
+}
+body {
+    background-image: url("photo.png");
+    background-repeat: no repeat;
+    background-size: cover;
+}
